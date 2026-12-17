@@ -9,7 +9,7 @@ move away and it slides back up.
 
 ![Peekaboo hiding the top part of a maximized browser](media/peekaboo-demo.gif)
 
-*Click the tray icon: the taskbar switches to auto-hide and the top part of Chrome or File Explorer slides above the screen. Touch the top edge and it slides back; address bar suggestions keep it open; move away and it hides again.*
+*Turn Peekaboo on: the taskbar auto-hides and the top part of Chrome or File Explorer slides above the screen. Touch the top edge and it slides back down; move away and it hides again.*
 
 | Off: the usual Windows | On: the whole screen is the page |
 | --- | --- |
