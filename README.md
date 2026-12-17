@@ -14,8 +14,10 @@ move away and it slides back up.
 | Off: the usual Windows | On: the whole screen is the page |
 | --- | --- |
 | ![Peekaboo off](media/peekaboo-off.png) | ![Peekaboo on](media/peekaboo-on.png) |
-| **File Explorer too** | **Tray menu** |
-| ![File Explorer with Peekaboo on](media/peekaboo-explorer.png) | ![Tray menu](media/peekaboo-menu.png) |
+
+**File Explorer too**
+
+![File Explorer with Peekaboo on](media/peekaboo-explorer.png)
 
 ## Install
 
